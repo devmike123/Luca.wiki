@@ -7,7 +7,7 @@ In this wiki, you'll get to know how to use Jarvis on your device!
 - Microsoft Visual Studio Code.
 - Microsoft VS Code Build Tools must be installed.
 - A microphone.
-- Note:- For PyAudio problem, please refer to 
+- Note:- For PyAudio problem, please refer to [this issue](https://github.com/DevMike123/Jarvis/issues/2#issue-1061971979)!
 
 # Steps to get started:~
 - Fork this repository.
